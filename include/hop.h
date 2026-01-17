@@ -1,0 +1,1 @@
+void hop(char** inputStrings, int inputStringsLen, char* launchDir, char lastPwd[]);

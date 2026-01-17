@@ -1,0 +1,1 @@
+void reveal(char** inputStrings, int inputStringsLen, char* launchDir, char lastPwd[]);
